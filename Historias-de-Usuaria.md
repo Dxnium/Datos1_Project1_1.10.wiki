@@ -1,1 +1,0 @@
-A continuación se detallan las historias de usuario
