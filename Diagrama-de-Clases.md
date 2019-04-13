@@ -4,6 +4,8 @@ A continuación se presenta el diagrama de clases del proyecto.
 
 ## Diagrama Inicial
 
+![](https://github.com/Dxnium/Datos1_Project1_1.10/blob/master/Images/diagramaInicial.JPG)
+
 
 
 
