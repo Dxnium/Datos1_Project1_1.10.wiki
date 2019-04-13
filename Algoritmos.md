@@ -23,4 +23,25 @@ that contains a single word on its data attribute to the linked list on the attr
 
 Removes the duplicates nodes present in the linked list.
 
+* playerCreation(String name)
+
+Player creation method, receives a string parameter that will serve as the name of the new player. The player will be created only if the amount of current connected clients is less than the maximum number of connections allowed.
+
+* verifyWord(String word)
+
+The method Verify word travels through the dictionary, comparing string values until it finds the string in the given parameter or reaches the end of the list.
+
+* randomTileGenerator()
+
+Random tile generator uses a random number generator to select a random tile from the game deck, taking into consideration the amount of tiles per letter, the tiles bigger in amount have a bigger chance of dropping.
+
+* refillTiles(PlayerLinkedListNode node)
+
+Refill tiles needed in the player dock until it fills completely.
+
+* playOrder()
+
+Play order draws a random tile per player, then uses selection sort to sort the array from lesser to greater string value.
+
+
 
