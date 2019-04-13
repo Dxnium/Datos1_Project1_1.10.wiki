@@ -7,5 +7,7 @@ Una cola es una estructura de datos donde el primer elemento en entrar es el pri
 En el presente proyecto se implementó de la manera tal que se crea una cola de _Socket_ clientes que se conectan al _ServerSocket_ para el manejo de los mismo. Con el fin de dar un óptimo manejo de los datos enviados y que no se cree una sobrecarga.
 
 ## Linked List
+Esta estructura de datos se utilizó para almacenar las palabras que se encuentran en un archivo txt mediante una función de lectura de archivos, y de esta forma al recorrerla para poder verificar si la escritura de la palabra esta correcta.Además se utilizó para almacenar las palabras generadas cada turno por los jugadores.
 
 ## Circular Linked List
+Para el manejo de turnos se utlizó 
