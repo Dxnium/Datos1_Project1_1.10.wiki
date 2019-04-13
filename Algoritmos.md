@@ -43,5 +43,5 @@ Refill tiles needed in the player dock until it fills completely.
 
 Play order draws a random tile per player, then uses selection sort to sort the array from lesser to greater string value.
 
-
+* verifyOrientation(String[][] selectedTiles)
 
