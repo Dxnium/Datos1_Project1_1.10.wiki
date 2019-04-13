@@ -69,4 +69,4 @@ Erase used tiles erase the tiles used by the player from the player dock.
 
 * checkFirstWord(String[][] sortedTiles, PlayerLinkedListNode node, String orientation)
 
-Check first word takes in consideration the special validations of this specific case, used to verify if the actions of the player are valid
+Check first word takes in consideration the special validations of this specific case, used to verify if the actions of the player are valid.
