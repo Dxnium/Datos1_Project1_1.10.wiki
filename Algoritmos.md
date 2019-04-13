@@ -45,3 +45,28 @@ Play order draws a random tile per player, then uses selection sort to sort the 
 
 * verifyOrientation(String[][] selectedTiles)
 
+Verify orientation determines the orientation of a word on the matrix(vertical, horizontal), else, determines invalid position.
+
+*  checkNewWord(String[][] sortedTiles,int x,int y, PlayerLinkedListNode node, String orientation)
+
+Check new word concatenates the strings of the placed tiles and forms words, it obtains the scores with applied multipliers, returns an array with both of these data.
+
+* processPlayedWords(String[][] sortedTiles,PlayerLinkedListNode node) 
+
+Process played words checks the words created or modified on a single turn, if all words are valid then the move is correct.
+
+* checkNewPlacement(String[][] sortedTiles)
+
+Check new placement makes sure that no tile isn't connected to another tile played on the current turn or in a previous one.
+
+* placeFirstWord(PlayerLinkedListNode node, String[][] sortedTiles)
+
+Place first word places the first word on the matrix.
+
+* eraseUsedTiles(String[][] sortedTiles, PlayerLinkedListNode node)
+
+Erase used tiles erase the tiles used by the player from the player dock.
+
+* checkFirstWord(String[][] sortedTiles, PlayerLinkedListNode node, String orientation)
+
+Check first word takes in consideration the special validations of this specific case, used to verify if the actions of the player are valid
